@@ -1,0 +1,43 @@
+# Autour de l'eau
+
+> Portail opendata national sur l’eau
+http://www.data.eaufrance.fr
+
+> [Dataset] Prélèvements en eau en France métropolitaine, année par année depuis 1982 :
+http://www.data.eaufrance.fr/jdd/ee6bb35c-44d7-4618-8a9e-05008713c843
+
+## Les agences de l'eau : 
+"Elles contribuent à réduire les pollutions de l’eau de toutes origines. Elles aident à protéger les ressources en eau et les milieux aquatiques."
+![Les 6 agences de l'eau en France](http://www.eau-artois-picardie.fr/sites/default/files/styles/image-page-detail/public/6_agences_de_leau_en_france_6.jpg?itok=fYnUP2kI)
+
+> Agence Picardie : prix de l'eau, stations d'épuration, volumes prélevés
+http://www.eau-artois-picardie.fr/qualite-de-leau-donnees-sur-leau/donnees-sur-les-usages-de-leau
+
+> Agence Rhône-Méditerranée, moins lisible : 
+http://www.rhone-mediterranee.eaufrance.fr/telechargements/index.php
+
+
+# Autour des pollutions de l'eau (et autres)
+
+> [Dataset] Teneur en pesticides dans les eaux souterraines : 
+https://www.data.gouv.fr/fr/datasets/pesticides-dans-les-eaux-souterraines/
+> Il y a eu des viz créées autour de ces données-là : 
+http://www.lafranceagricole.fr/actualites/open-data-phytos-letat-des-nappes-aportee-de-clic-1,1,1097877562.html
+
+## Suivi et redevances des pollueurs
+
+> Registre des émissions polluantes (principales installations industrielles, stations d'épuration urbaines de plus de 100 000 équivalents habitants,
+certains élevages) : 
+http://www.georisques.gouv.fr/dossiers/irep-registre-des-emissions-polluantes
+
+> La redevance pour pollution diffuse (produits phytosanitaires) : 
+http://www.eau-artois-picardie.fr/sites/default/files/presentation_redevance_pollutions_diffuses.pdf
+> [Dataset] Vente de pesticides par département :
+http://www.data.eaufrance.fr/jdd/660d6c71-6ae3-4d51-be4d-faf73567643e
+---Image---
+
+**Le registre phytosanitaire**
+Afin de vérifier la bonne utilisation des produits, les agriculteurs doivent noter toutes leurs interventions dans leur registre phytosanitaire. Ce document est obligatoire pour tous les utilisateurs de produits phytosanitaires. Ce document peut être fait sur n’importe quel support, carnet de plaine, fiche parcellaire ou logiciel informatique (mes p@rcelles). Dans tous les cas, le registre doit être à jour.
+
+
+
