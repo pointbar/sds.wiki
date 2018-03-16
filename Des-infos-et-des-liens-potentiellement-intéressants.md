@@ -3,6 +3,9 @@
 > Portail opendata national sur l’eau
 http://www.data.eaufrance.fr
 
+> A priori même données que lien précédent mais listées par type de données (ça donne une idée de quoi y trouver) : 
+http://www.eaufrance.fr/donnees/acceder-aux-donnees
+
 > [Dataset] Prélèvements en eau en France métropolitaine, année par année depuis 1982 :
 http://www.data.eaufrance.fr/jdd/ee6bb35c-44d7-4618-8a9e-05008713c843
 
