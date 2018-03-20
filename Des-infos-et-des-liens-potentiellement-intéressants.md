@@ -9,6 +9,12 @@ http://www.eaufrance.fr/donnees/acceder-aux-donnees
 > [Dataset] Prélèvements en eau en France métropolitaine, année par année depuis 1982 :
 http://www.data.eaufrance.fr/jdd/ee6bb35c-44d7-4618-8a9e-05008713c843
 
+> Comprendre les services de l'eau, d'assainissement collectif ou non collectif, différentes formes de délégation... : 
+http://www.eaufrance.fr/comprendre/l-eau-potable-et-l-assainissement/services-publics-de-l-eau-et-de-l
+
+> [Dataset] Observatoire national des services d'eau et d'assainissement : 
+http://www.services.eaufrance.fr/donnees/telechargement
+
 ## Les agences de l'eau : 
 "Elles contribuent à réduire les pollutions de l’eau de toutes origines. Elles aident à protéger les ressources en eau et les milieux aquatiques."
 ![Les 6 agences de l'eau en France](http://www.eau-artois-picardie.fr/sites/default/files/styles/image-page-detail/public/6_agences_de_leau_en_france_6.jpg?itok=fYnUP2kI)
