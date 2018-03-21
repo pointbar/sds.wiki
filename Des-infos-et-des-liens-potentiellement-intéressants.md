@@ -25,6 +25,8 @@ http://www.eau-artois-picardie.fr/qualite-de-leau-donnees-sur-leau/donnees-sur-l
 > Agence Rhône-Méditerranée, moins lisible : 
 http://www.rhone-mediterranee.eaufrance.fr/telechargements/index.php
 
+**Assainissement non-collectif**
+"L’assainissement non collectif (ANC), aussi appelé assainissement autonome ou individuel, constitue la solution technique et économique la mieux adaptée en milieu rural. Il concerne les habitations non raccordées à un réseau public de collecte des eaux usées, soit 15 à 20% de la population française. L’ANC est reconnu comme une solution à part entière, alternative à l’assainissement collectif et au moins aussi efficace."
 
 # Autour des pollutions de l'eau (et autres)
 
