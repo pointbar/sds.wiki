@@ -36,12 +36,15 @@ http://www.rhone-mediterranee.eaufrance.fr/telechargements/index.php
 ### Comprendre la facture d'eau potable et ce que recouvre chaque ligne
 http://www.eau-adour-garonne.fr/fr/grands-dossiers/le-prix-de-l-eau-potable.html
 
+"En 2008, la redevance « Lutte contre la Pollution » (affectée à la ligne Eau Potable) a été scindée en deux parties pour donner naissance à une nouvelle redevance « Modernisation des Réseaux de Collecte » affectée à la rubrique assainissement, ce qui a généré une baisse du prix de l’eau.
+
 ### Pourquoi votre facture augmente-t-elle régulièrement ?
 Pour plusieurs raisons : 
 - les réseaux de distribution doivent être modernisés,
 - le traitement des eaux usées doit être de plus en plus exigeant pour préserver l'environnement,
 - l'eau captée doit subir de plus en plus de traitements spécifiques et coûteux pour être rendue potable face à la multiplication ou à l’accroissement des sources de pollutions (rejets des villes, des industries, pesticides et nitrates) …
 
+Schéma du petit cycle de l'eau et sa facturation (ne pas tenir compte des chiffres) : 
 ![](https://www.gaz-et-eaux.info/var/ezwebin_site/storage/images/sites/gaz-et/menuit4/menuit2/dossie/fiche5/bloc/1267780-3-fre-FR/Bloc.png)
 
 # Autour des pollutions de l'eau (et autres)
