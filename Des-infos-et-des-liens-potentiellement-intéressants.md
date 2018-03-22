@@ -27,15 +27,16 @@ http://www.rhone-mediterranee.eaufrance.fr/telechargements/index.php
 
 ## Le petit cycle de l'eau
 
-**Amont et aval de la consommation**
-
+### Amont et aval de la consommation
 "Le service de « eau potable » comprend le prélèvement d’eau dans le milieu naturel, sa potabilisation et sa distribution. Le service « assainissement » comprend la collecte, le transport et le traitement des eaux usées ainsi que l’élimination ou la valorisation des boues produites lors des traitements."
 
-**Assainissement non-collectif**
-
+### Assainissement non-collectif
 "L’assainissement non collectif (ANC), aussi appelé assainissement autonome, individuel ou “fosse septique”, constitue la solution technique et économique la mieux adaptée en milieu rural. Il concerne les habitations non raccordées à un réseau public de collecte des eaux usées, soit 15 à 20% de la population française. L’ANC est reconnu comme une solution à part entière, alternative à l’assainissement collectif et au moins aussi efficace."
 
-**Pourquoi votre facture augmente-t-elle régulièrement ?**
+### Comprendre la facture d'eau potable et ce que recouvre chaque ligne
+http://www.eau-adour-garonne.fr/fr/grands-dossiers/le-prix-de-l-eau-potable.html
+
+### Pourquoi votre facture augmente-t-elle régulièrement ?
 Pour plusieurs raisons : 
 - les réseaux de distribution doivent être modernisés,
 - le traitement des eaux usées doit être de plus en plus exigeant pour préserver l'environnement,
