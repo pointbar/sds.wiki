@@ -42,6 +42,8 @@ Pour plusieurs raisons :
 - le traitement des eaux usées doit être de plus en plus exigeant pour préserver l'environnement,
 - l'eau captée doit subir de plus en plus de traitements spécifiques et coûteux pour être rendue potable face à la multiplication ou à l’accroissement des sources de pollutions (rejets des villes, des industries, pesticides et nitrates) …
 
+![](https://www.gaz-et-eaux.info/var/ezwebin_site/storage/images/sites/gaz-et/menuit4/menuit2/dossie/fiche5/bloc/1267780-3-fre-FR/Bloc.png)
+
 # Autour des pollutions de l'eau (et autres)
 
 > [Dataset] Teneur en pesticides dans les eaux souterraines : 
