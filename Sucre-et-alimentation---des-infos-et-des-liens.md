@@ -24,3 +24,6 @@ Avec moyenne de 2500 kcal recommandées /jour pour un adulte, 10% des apports = 
 
 # Quantités réellement ingérées
 Au niveau mondial, l’apport en sucres libres varie selon l’âge, la situation et le pays. En Europe, celui-ci va, chez l’adulte, de 7%-8% de la ration énergétique totale en Hongrie et en Norvège à 16%-17% en Espagne et au Royaume-Uni. Chez l’enfant, il est beaucoup plus élevé et compris entre 12% environ au Danemark, en Slovénie et en Suède et près de 25% au Portugal.
+
+Etude 2006-2007 : les français consomment 50 à 60g de sucres par jour.
+[Quid des enfants ?]
