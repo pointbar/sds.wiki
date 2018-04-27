@@ -27,3 +27,6 @@ Au niveau mondial, l’apport en sucres libres varie selon l’âge, la situatio
 
 Etude 2006-2007 : les français consomment 50 à 60g de sucres par jour.
 [Quid des enfants ?]
+
+*A vérifier / préciser :*
+Les enfants de 3 à 6 ans consomment 27,5 % de leur alimentation quotidienne sous forme de sucre,  ceux de 7 à 10 ans, 24,6 %, et les adolescents de 11 à 14 ans, 22,2 %. À l'âge adulte, ils sont de 19,9 % chez la femme et de 17,5 % chez l'homme.
