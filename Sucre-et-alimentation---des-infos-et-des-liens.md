@@ -35,8 +35,8 @@ Les principales sources de sucres libres sont :
 
 ## Etude européenne 2017
 
-|   | Enfant | Adulte |
-| ------------- | ------------- |  |
+| Donnée | Enfant | Adulte |
+| ------------- | ------------- | ------------- |
 | Total sugars in energy intakes  | 16%-26%  | 15%-21% |
 | Added sugars in total energy intakes  | 11%-17%  | 7%-11% |
 | Sweet products in added sugars  | 40-50%  | 36-61% |
