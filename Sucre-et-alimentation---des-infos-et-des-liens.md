@@ -33,6 +33,18 @@ Les principales sources de sucres libres sont :
 - les boissons (15 à 27 % des sucres libres via les sodas et jus de fruits) ;
 - et dans une moindre mesure les produits laitiers (6 à 7 % des sucres libres via les yaourts sucrés/aromatisés/aux fruits et laits aromatisés)3. 
 
+## Etude européenne 2017
+
+|   | Enfant | Adulte |
+| ------------- | ------------- |  |
+| Total sugars in energy intakes  | 16%-26%  | 15%-21% |
+| Added sugars in total energy intakes  | 11%-17%  | 7%-11% |
+| Sweet products in added sugars  | 40-50%  | 36-61% |
+| Beverages in added sugars  | 20-34%  | 12-31% |
+| Dairy products in added sugars  | 6-18%  | 4-15% |
+
+Sweet products (e.g. confectionery, chocolates, cakes and biscuits, sugar, and jam) [are] major contributors to total sugars intake in all countries, genders and age groups, followed by fruits, beverages and dairy products.
+
 ## Autres 
 Au niveau mondial, l’apport en sucres libres varie selon l’âge, la situation et le pays. En Europe, celui-ci va, chez l’adulte, de 7%-8% de la ration énergétique totale en Hongrie et en Norvège à 16%-17% en Espagne et au Royaume-Uni. Chez l’enfant, il est beaucoup plus élevé et compris entre 12% environ au Danemark, en Slovénie et en Suède et près de 25% au Portugal.
 
